@@ -113,7 +113,9 @@ const PICKS = {
 };
 
 /* Looked for and not found at a usable size in any official source. */
-const NONE = {};
+const NONE = {
+	mayohiga: 'only the 384x448 Perfect Cherry Blossom stage backgrounds; the Gensou Narrato Graph painting is a fan TRPG book',
+};
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 

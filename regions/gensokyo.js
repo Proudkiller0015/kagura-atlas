@@ -189,6 +189,7 @@
 	   them in this order. */
 	var TRAILS = [
 		[[-300,236],[-279,228],[-277,210],[-280,194]],                        /* forest  -> Kourindou    */
+		[[-300,236],[-308,256],[-318,276],[-312,298],[-298,315]],             /* forest  -> Mayohiga     */
 		[[-305,118],[-285,108],[-263,96]],                                    /* bamboo  -> Eientei      */
 		/* bamboo -> Muenzuka: the Road of Luminality and the west road under the mountains */
 		[[-305,118],[-345,100],[-400,90],[-450,78],[-500,80],[-540,100],[-556,150],[-552,200],[-545,245],[-530,278]],
@@ -215,7 +216,6 @@
 	var DECOR = [
 		['house', -251, 223],   /* Marisa's house       */
 		['house', -321, 269],   /* Alice's house        */
-		['house', -298, 315],   /* Mayohiga             */
 		['hall',  -312, 158],   /* the Hall of Dreams   */
 		['castle', -554, 104],  /* Needle Castle        */
 		['cave',  -230, 262],   /* by the Eastern Hot Springs */
@@ -375,7 +375,15 @@
 		  catch:['Ghost','Dark','Steel','Poison'],
 		  doing:['See what has washed up','Pay respects','Do not stay after dark'],
 		  live:[],
-		  hook:'Most of what washes up now is from Kagura, not the outside world. Someone is collecting it before the shop does.' }
+		  hook:'Most of what washes up now is from Kagura, not the outside world. Someone is collecting it before the shop does.' },
+		{ id:'mayohiga', box:[20,16], name:'Mayohiga', x:-298, y:315, island:'Gensokyo', kind:'wild',
+		  blurb:'A deserted village you only find by getting lost, its houses empty and its streets full of cats. Somewhere past it, on the border itself, is the house of Yukari Yakumo, if she lets you find it.',
+		  facts:['Found only by getting lost','Empty houses, and a great many cats','Chen lives here','The Yakumo residence, on the border'],
+		  chans:CH(['mayohiga','yakumo-residence']),
+		  catch:['Normal','Dark','Psychic','Ghost'],
+		  doing:['Get lost on purpose','Take something home for luck','Knock at the house on the border, and hope the fox answers'],
+		  live:[],
+		  hook:'Since the collision the house on the border has been open more often. Its owner is watching Kagura through the gaps, and she has not said why.' }
 	];
 
 	var ROUTE_INFO = {
@@ -429,6 +437,7 @@
 		myouren: { streets: [[[0,10],[0,2]]], b: [['hall',-7,-7],['lantern',-9,4],['lantern',9,4],['house',9,-6]] },
 		hakurei: { streets: [], b: [['torii',-8,4],['hall',0,-9],['lantern',-12,-4],['lantern',12,-2]] },
 		kourindou: { streets: [], b: [['house',-4,-4]] },
+		mayohiga: { streets: [[[-8,2],[8,2]]], b: [['house',-9,-6],['house',2,-6],['house',-4,6],['mansion',10,4]] },
 		scarletmansion: { streets: [[[0,14],[0,6]]], b: [['mansion',-11,-8]] },
 		eientei: { streets: [], b: [['hall',-7,-6],['house',8,4]] },
 		genbu: { streets: [], b: [['house',-12,-2],['house',4,6]] },
@@ -508,7 +517,7 @@
 			['PEONY FIELD', -494, 176], ['MORIYA ROPE WAY', -432, 166], ['HALL OF DREAMS', -306, 156],
 			['YOKAI TRAIL', -298, 142], ['FAIRY\'S TREE', -226, 214], ['SPRING LANE', -404, 250],
 			['TANUKI FOREST', -462, 262], ['PHANTOM MEADOWS', -460, 292], ['ROAD OF RECONSIDERATION', -470, 338],
-			['BARRIER OF LIFE AND DEATH', -374, 366], ['MAYOHIGA', -294, 324], ['MARISA\'S HOUSE', -247, 232],
+			['BARRIER OF LIFE AND DEATH', -374, 366], ['MARISA\'S HOUSE', -247, 232],
 			['ALICE\'S HOUSE', -317, 280], ['EASTERN HOT SPRINGS', -232, 256], ['HYPER VESSEL RUINS', -242, 288],
 			['ROAD OF LUMINALITY', -486, 72]
 		],

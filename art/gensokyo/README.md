@@ -57,3 +57,9 @@ so a route shows canon scenery of the road it walks.
 | `route-304` | [Th105BambooForest.jpg](https://en.touhouwiki.net/index.php?title=File%3ATh105BambooForest.jpg) (Touhou Wiki) | Scarlet Weather Rhapsody stage background: the edge of the bamboo | 632x539 |
 | `route-305` | [1_Story_Card_Report_＃29.png](https://touhoulostword.wiki.gg/index.php?title=File%3A1_Story_Card_Report_%EF%BC%8329.png) (Touhou LostWord Wiki) | Touhou LostWord, "Report #29": the stream upriver of Genbu Ravine | 2048x1025 |
 | `route-306` | [5_Story_Card_Infinity_Garden.png](https://touhoulostword.wiki.gg/index.php?title=File%3A5_Story_Card_Infinity_Garden.png) (Touhou LostWord Wiki) | Touhou LostWord, story card "Infinity Garden": Yuuka in the sunflowers | 2048x1024 |
+
+## Still without a picture
+
+These show the "artwork coming" card.
+
+- `mayohiga` - only the 384x448 Perfect Cherry Blossom stage backgrounds; the Gensou Narrato Graph painting is a fan TRPG book
